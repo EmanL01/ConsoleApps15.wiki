@@ -61,7 +61,7 @@ The Application should:
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 
-1. Have an diversity of input for example right now only number can be inputted for a choice of converting from to to, Extension will be that have it allow the user to enter different format of input for e.g. miles, Miles and 2 and the program accepts all of it.
+1. Have a diversity of input for example right now only number can be inputted for a choice of converting from to to, Extension will be that have it allow the user to enter different format of input for e.g. miles and miles, the program accepts all of it.
 
 2. When outputting for a single mile, feet and metres the program will output for e.g. 1 mile instead of 1 miles and for the rest of the units.
 
