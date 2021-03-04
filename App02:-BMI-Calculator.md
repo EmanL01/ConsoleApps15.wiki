@@ -53,8 +53,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
+
+1. A method where the program loops itself and once the calculation is done, it asks the user again if they want to continue on with the BMI Calculator again.
+
+2. Have a different type of input, on my program right now only number is accepted as a inputted for a choice of calculations, Extension will be that have it allow the user to enter different format of input for e.g. Metric and metric and the program accepts all of it.
+
 3. Improvement, Extension or limitation
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
