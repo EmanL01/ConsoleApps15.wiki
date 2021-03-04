@@ -34,16 +34,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Testing
 ### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
-1. Starting the Application
-(https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20start.JPG)
-2. Inputting values
-(https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Input.JPG)
-3. Outputting results abd Displaying a message to BAME groups
-(https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20output.JPG)
-
-
-*Please replace these examples*    
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+1. Starting the Application (https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20start.JPG)
+2. Inputting values (https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20Input.JPG)
+3. Outputting results and 
+   Displaying a message to BAME groups (https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20output.JPG)
+                                                      
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
 
