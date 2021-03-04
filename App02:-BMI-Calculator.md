@@ -58,6 +58,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 2. Have a different type of input, on my program right now only number is accepted as a inputted for a choice of calculations, Extension will be that have it allow the user to enter different format of input for e.g. Metric and metric and the program accepts all of it.
 
-3. Improvement, Extension or limitation
+3. Use of a validation and error message, if user inputs string instead of integer or mix of both then the program will display error message or go even further and loop until input is in correct format.
+
 4. Improvement, Extension or limitation
 5. Improvement, Extension or limitation
