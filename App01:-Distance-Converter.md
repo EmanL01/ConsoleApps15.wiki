@@ -61,8 +61,13 @@ The Application should:
 | 03 | Invalid number | choice = "miles" | Error Message |  | |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. Have an diversity of input for example right now only number can be inputted for a choice of converting from to to, Extension will be that have it allow the user to enter different format of input for e.g. miles, Miles and 2 and the program accepts all of it.
+
+2. When outputting for a single mile, feet and metres the program will output for e.g. 1 mile instead of 1 miles and for the rest of the units.
+
+3. Have a validation and error message, if user inputs string instead of integer or mix of both then the program will display error message and loop until input is in correct format.
+
+4. Have a quit method that allows user to quit from the start or if in loop until right, user can use the quit method to end the loop and quit the program.
+
+5. Have a method where the program repeats itself when the calculation is done so it asks the user again if they want to convert distance units or quit.
