@@ -40,11 +40,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
    Displaying a message to BAME groups (https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI%20output.JPG)
                                                       
 ### Web Screen Shots (12 Marks)
-*Please replace these examples*    
-
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+*Please replace these examples*     
     
 ### BMI Chart Used
 ![BMI Chart](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/BMI_Chart.jpg)
@@ -52,6 +48,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Input Choice | 1 or 2 | Metric unit or Imperial unit | Metric unit or Imperial unit | ok |
+| 02 | Imperial unit  | 2 | Enter Info in stones & pounds, height & Inches | Enter Info in stones & pounds, height & Inches | ok |
+| 03 | Metric unit  | 1 | Enter Info in kg & metres | Enter Info in kg & metres | ok |
+| 04 | Metric BMI  | 1.824, 46 | Your BMI is 13.83, You're in Underweight range | Your BMI is 13.83, You're in Underweight range | ok |
+| 05 | Imperial BMI  | 5.9, 101, 7 | Your BMI is 29.38| Your BMI is 29.38| ok |
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 
