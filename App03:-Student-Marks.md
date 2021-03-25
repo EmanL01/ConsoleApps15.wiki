@@ -28,11 +28,20 @@ The first version of this application will allow a tutor to enter a single mark 
 *to be inserted by the student*
 ## Testing
 ### Example Screen Shots (36 Marks)
+Output and display an application heading
+
 Input a single mark for each of at least 10 students:
 (https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Input%20Marks.JPG)
 
-Display a list of the students together with their mark and their grade:
-https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Display%20Students%2C%20Marks%20and%20Grades.JPG
+Display a list of the students together with their mark and their grade:(https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Display%20Students%2C%20Marks%20and%20Grades.JPG)
+
+Calculate and display the mean mark, the minimum mark and the maximum mark
+(https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Display%20Min%2CMax%20and%20Mean%20Mark.JPG)
+
+The Whole Program:
+(https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Final%20App03.JPG)
+
+
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
