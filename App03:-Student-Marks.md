@@ -29,7 +29,7 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 ### Example Screen Shots (36 Marks)
 
-Output and display an application heading
+Output and display an application heading:
 (https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Application%20heading.JPG)
 
 Input a single mark for each of at least 10 students:
