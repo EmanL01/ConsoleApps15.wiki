@@ -29,8 +29,7 @@ My Case Diagram:
 
 ### UML: Class Diagram (16 Marks)
 
-My Class Diagram:
-(https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03_Diagram.JPG)
+My Class Diagram: (https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/App03_Diagram.JPG)
 
 ## Testing
 ### Example Screen Shots (36 Marks)
