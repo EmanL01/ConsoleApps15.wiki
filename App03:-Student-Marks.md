@@ -47,9 +47,14 @@ The Whole Program:
 ### Results of Unit Testing (44 Marks)
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. Have some sort of validation and error message for e.g. user inputs string or double instead of integer vice versa then the program will display error message and loop until input is in correct format.
+
+2. A method where not only user gets to add their own marks in but also the name of the students as well in contrast to adding marks to already provided names.
+
+3. A method where the program has the option to re-run and the application, with the re-run option the program automatically clears the entered data in the arraylist and after runs the program again from the beginning.
+
+4. Since it's an input of mark then it is fair to say sometimes it is not a whole integer but can come in form of decimals so in this case I could improve it by having the program accept both integer and double input. 
+
+
+5. Have a method where it allows the user to see a specific student details instead of displaying all students details or enter a mark and whoever marks is within the inputted mark's range then corresponding students details is displayed.
