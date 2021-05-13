@@ -25,11 +25,14 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 ![Case Diagram](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Use%20Case%20Diagram.JPG)
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
 ![Class Diagram](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/UML%20Diagram%20App04.JPG)
 ## Testing (18 marks)
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
-![Post Message](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Add%20Msg.JPG)
+![Add Message](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Add%20Msg.JPG)
+![Add Photo](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Add%20Img.JPG)
+![Add Photo](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Add%20Img.JPG)
+![Add & Display comment](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Comment%20post.JPG)
+
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
