@@ -56,9 +56,12 @@ The user can:-
 | 08 | Remove a particular post | 5 | Asks for username and their posts should be removed | Specific username posts is removed | Good |
 | 09 | Quit Choice | 7 | The program should end and Closes off | The program should end and Closes off | Good |
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1.  A friend adding feature where user can type in a specific username and have the option to add as a friend and can be removed and displayed in friends list.
+
+2. A validation check followed by an error message for e.g. user inputs string or double in the user input for integer or other way around which results in the program displaying an error message and looping until input is in correct format.
+
+3. A extension could be a story like feature where a user can post a message or photo and dedicate it a certain amount of time for it to be shown and once the timer is over the posts expires, leaving option to display and see the posts render less.
+
+4. Have a fully functional web only version
+
+5. A group feature, users can be added in a big group to send messages and photos in that specific group, user has to have the name of the group to be able to view and join the group.
