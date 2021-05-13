@@ -50,7 +50,7 @@ The user can:-
 | 02 | Add Photo | Cat.jpg | Photo added successfully | The photo is added successfully | good |
 | 03 | Add Like | 1 | Specific Post is chosen and Liked | Post is displayed with the like | Good |
 | 04 | Add Comment | 3 | Specific Post is chosen and Commented on | Post is displayed with the comment | Good |
-| 05 | Unlike | | 6 | Specific Post is chosen and unlike | If previously liked, like is removed or no changes | The post is displayed with no like |Good|
+| 05 | Unlike | | 6 | Specific Post is chosen and unlike | If previously liked, like is removed or no changes | The post is displayed with no like|Good|
 | 06 | Display all the posts for a date/time period | 3,4 | Time elapsed and date should be shown | Time elapsed and date is shown | Good |
 | 07 | Display all the posts of a particular author | 3 | Asks for username and their posts should be shown | Specific username posts is shown | Good |
 | 08 | Remove a particular post | 5 | Asks for username and their posts should be removed | Specific username posts is removed | Good |
