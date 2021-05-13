@@ -44,7 +44,17 @@ The user can:-
 
 
 ### Black Box Testing
-*NONE*
+| Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
+|:---:|-----|------|------|------|------|
+| 01 | Message post check| Hello |The message should be posted | The message was posted | ok|
+| 02 | Photo post check | Cat.jpg/Cat | The photo should be posted | The photo was posted | ok |
+| 03 | Remove Post | 1 | Post with ID should be removed | The post was removed | ok|
+| 04 | Display all posts | 4 | All should post made should appear with their ID etc. | All posts were shown | ok |
+| 05 | Display posts by a certain user | Author name of post  | The individual post should be shown | The post was shown | ok |
+| 06 | Add Like | Enter ID of the post you would like to like (1) | The post should be liked | The post was liked | ok |
+| 07 | Quit | 7 | The programme should close | The programme was closed | ok |
+| 08 | Comment on Post | Enter in the Post ID ie (1) | The comment should be added | The comment was added | ok |
+| 09 | Metric - Obese level 2 | 93.2kg 152.4cm | 35 | 36 | ok |
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation
