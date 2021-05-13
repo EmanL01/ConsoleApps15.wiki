@@ -29,6 +29,7 @@ The user can:-
 ![Class Diagram](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/UML%20Diagram%20App04.JPG)
 ## Testing (18 marks)
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
+![Post Message](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Add%20Msg.JPG)
 ### Black Box Testing
 *NONE*
 ## Evaluation (20 Marks)
