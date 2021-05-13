@@ -28,9 +28,19 @@ The user can:-
 ![Class Diagram](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/UML%20Diagram%20App04.JPG)
 ## Testing (18 marks)
 ![Add Message](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Add%20Msg.JPG)
+
 ![Add Photo](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Add%20Img.JPG)
-![Add Photo](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Add%20Img.JPG)
+
+![Add & Display Like](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Like%20Post.JPG)
+
 ![Add & Display comment](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Comment%20post.JPG)
+
+![Display Date & Time comment](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Display%20Date%26Time.JPG)
+
+![Display One UserPost](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Display%201%20User.JPG)
+
+![Remove Post](https://github.com/EmanL01/ConsoleApps15/blob/master/ConsoleAppProject/Images/Remove%20Post.JPG)
+
 
 
 ### Black Box Testing
