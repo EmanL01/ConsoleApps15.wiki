@@ -46,11 +46,12 @@ The user can:-
 ### Black Box Testing
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Message post check| Hello |The message should be posted | The message was posted | ok|
-| 02 | Photo post check | Cat.jpg/Cat | The photo should be posted | The photo was posted | ok |
-| 03 | Remove Post | 1 | Post with ID should be removed | The post was removed | ok|
-| 04 | Display all posts | 4 | All should post made should appear with their ID etc. | All posts were shown | ok |
-| 05 | Display posts by a certain user | Author name of post  | The individual post should be shown | The post was shown | ok |
+| 01 | Add Message | Hello World | Message added successfully | The message is added successfully | good |
+| 02 | Add Photo | Cat.jpg | Photo added successfully | The photo is added successfully | good |
+| 03 | Add Like | 1 | Specific Post is chosen and Liked | Post is displayed with the like | Good |
+| 04 | Add Comment | 3 | Specific Post is chosen and Commented on | Post is displayed with the comment | Good |
+| 05 | Unlike | Specific Post is chosen and unliked | If previously liked, like is removed otherwise no changes | The post is displayed with no like |
+Good |
 | 06 | Add Like | Enter ID of the post you would like to like (1) | The post should be liked | The post was liked | ok |
 | 07 | Quit | 7 | The programme should close | The programme was closed | ok |
 | 08 | Comment on Post | Enter in the Post ID ie (1) | The comment should be added | The comment was added | ok |
